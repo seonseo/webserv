@@ -308,6 +308,17 @@ server {
 - [ServerManager](src/ServerManager/README.md)
 - [TimeoutHandler](src/TimeoutHandler/README.md)
 
+## 브랜치 안내
+
+| 브랜치 | 용도 |
+| --- | --- |
+| `main` | 기본 브랜치. 최종 구현과 실행 문서가 있습니다. |
+| `release` | WebServ 2.0 스냅샷. 당시 Dockerfile과 테스트 자료가 있습니다. |
+| `42tester` | 42 과제 테스터 실행 가이드와 호환성 조정 이력입니다. |
+| `test/client_manager` | 클라이언트 연결과 세션 관리 테스트입니다. |
+| `test/demultiplexer` | `kqueue` 이벤트 처리 테스트입니다. |
+| `test/timeout_handler` | 연결 타임아웃 처리 테스트입니다. |
+
 ## 개발 팀원
 
 - sehyupar

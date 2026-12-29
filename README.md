@@ -6,6 +6,8 @@
 
 ## 개요
 
+이 저장소는 42 공통 과정에서 진행한 WebServ 팀 과제의 작업 기록입니다. [팀 원본 저장소](https://github.com/webserv-blah/webserv)
+
 WebServ는 C++98로 구현된 경량 HTTP 서버로 HTTP/1.1 프로토콜을 지원합니다. 이 프로젝트는 현대적인 웹 서버 구현을 통해 핵심 네트워킹 개념, 이벤트 기반 프로그래밍 및 논블로킹 I/O를 보여줍니다.
 
 ## 특징
@@ -254,14 +256,14 @@ flowchart TD
 
 ```bash
 # 레포지토리 클론
-git clone https://github.com/yourusername/webserv.git
+git clone https://github.com/seonseo/webserv.git
 cd webserv
 
 # 프로젝트 빌드
 make
 
 # 설정 파일로 실행
-./webserv configs/default.conf
+./webserv config/config.conf
 
 ```
 

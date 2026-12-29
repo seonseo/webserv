@@ -18,16 +18,16 @@
    #!/Users/damin/francinette/venv/bin/python3    # 시스템 경로에 맞게 수정
    ```
 
-4. 제공된 `config_example.conf` 설정 사용:
+4. 저장소 루트에서 [제공된 설정 파일](../config/config.conf)로 서버를 실행합니다.
    ```
-   ./webserv config_example.conf
+   ./webserv config/config.conf
    ```
 
-5. 다음 주소로 예제 접근:
-   - http://localhost:8080/ - 모든 예제 링크가 있는 메인 인덱스
-   - http://localhost:8080/cgi-bin/hello.py - 간단한 인사말 스크립트
-   - http://localhost:8080/cgi-bin/info.py - 서버/요청 정보
-   - http://localhost:8080/cgi-bin/form.py - 폼 처리 예제
+5. CGI가 활성화된 `127.0.0.1:8081`에서 예제를 엽니다.
+   - [메인 인덱스](http://127.0.0.1:8081/)
+   - [인사말 예제](http://127.0.0.1:8081/cgi-bin/hello.py)
+   - [서버 및 요청 정보](http://127.0.0.1:8081/cgi-bin/info.py)
+   - [폼 처리 예제](http://127.0.0.1:8081/cgi-bin/form.py)
 
 ## 포함된 예제
 
